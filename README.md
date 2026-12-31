@@ -4,7 +4,7 @@ This project performs object recognition on images using the CIFAR-10 dataset. I
 
 ---
 
-## 📦 Dataset
+## Dataset
 
 **Source:** [Kaggle - CIFAR-10](https://www.kaggle.com/c/cifar-10)
 
@@ -16,7 +16,7 @@ This project performs object recognition on images using the CIFAR-10 dataset. I
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - **Languages:** Python
 - **Libraries:** NumPy, Pandas, Matplotlib, OpenCV, PIL
@@ -25,7 +25,7 @@ This project performs object recognition on images using the CIFAR-10 dataset. I
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 
@@ -48,7 +48,7 @@ cifar10-object-recognition/
 
 ---
 
-## ⚙️ Setup Instructions
+## Setup Instructions
 
 1. **Install Kaggle CLI and upload your `kaggle.json`**
 
@@ -85,7 +85,7 @@ with py7zr.SevenZipFile('/content/train.7z', mode='r') as z:
 
 ---
 
-## 🧪 Model Training
+## Model Training
 
 ### 1. Basic Neural Network
 
@@ -102,7 +102,7 @@ with py7zr.SevenZipFile('/content/train.7z', mode='r') as z:
 
 ---
 
-## 📊 Results
+## Results
 
 * Accuracy (Basic NN): \~36%
 * Accuracy (ResNet50): Higher, varies by epochs and data augmentation
@@ -110,7 +110,7 @@ with py7zr.SevenZipFile('/content/train.7z', mode='r') as z:
 
 ---
 
-## 📌 Notes
+## Notes
 
 * Images read using `cv2.imread()` or `PIL.Image`
 * Labels mapped using custom dictionary
